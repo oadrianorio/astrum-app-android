@@ -1,2 +1,2 @@
 # astrum-app-android
-Aplicativo Android Astrum
+Astrum — aplicativo Android. APKs disponíveis na aba Releases.
