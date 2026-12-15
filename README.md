@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/github/license/oadrianorio/astrum-app-android)](LICENSE)
 
 
-(https://raw.githubusercontent.com/oadrianorio/astrum-app-android/main/publigifastrum.gif)
+![Demo do Astrum](https://raw.githubusercontent.com/oadrianorio/astrum-app-android/main/publigifastrum.gif)
 
 ---
 
