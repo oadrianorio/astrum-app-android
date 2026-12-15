@@ -16,19 +16,19 @@ Baixe a versão mais recente diretamente aqui:
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-- 📍 **Detecção automática** da localização do usuário
-- 🛰️ **Rastreamento de satélites** em tempo real
-- 🌎 Exibição baseada na posição geográfica atual
-- 📡 Atualização dinâmica dos dados orbitais
-- 📊 Visualização das informações dos satélites
-- 📱 Interface moderna com **Jetpack Compose**
-- 🌐 Integração com serviços online para atualização dos dados
+-  **Detecção automática** da localização do usuário
+-  **Rastreamento de satélites** em tempo real
+-  Exibição baseada na posição geográfica atual
+-  Atualização dinâmica dos dados orbitais
+-  Visualização das informações dos satélites
+-  Interface moderna com **Jetpack Compose**
+-  Integração com serviços online para atualização dos dados
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - **Linguagem:** Kotlin
 - **UI Framework:** Jetpack Compose
@@ -39,7 +39,7 @@ Baixe a versão mais recente diretamente aqui:
 
 ---
 
-## 📋 Instalação
+##  Instalação
 
 1. Baixe o arquivo `.apk` acima
 2. Abra o arquivo no celular
@@ -48,13 +48,13 @@ Baixe a versão mais recente diretamente aqui:
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 O objetivo do Astrum é fornecer uma ferramenta prática para observação e monitoramento de satélites artificiais a partir da localização do usuário, contribuindo para fins educacionais, científicos e de entretenimento.
 
 ---
 
-## 👨‍💻 Desenvolvedor
+##  Desenvolvedor
 
 Desenvolvido por **Adriano A.C.**
 
