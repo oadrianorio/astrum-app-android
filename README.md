@@ -12,7 +12,7 @@
 
 Baixe a versão mais recente diretamente aqui:
 
-[**Baixar Astrum v1.0.0 APK**](https://github.com/oadrianorio/astrum-app-android/releases/latest/download/astrum-v1.0.0.apk)
+[**Baixar Astrum v1.0.0 APK**](https://github.com/oadrianorio/astrum-app-android/releases/download/v1.0.0/Astrum-v1.0.0-release.apk)
 
 ---
 
